@@ -1,0 +1,5 @@
+/ncon/0/nyapi/0print/0/nint/0/ngrim /0
+grim/0
+yapi/0
+yes/0
+pride/0
